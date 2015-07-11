@@ -118,8 +118,16 @@ Now we're ready to actually run the calibration. Keep both the camera node and t
 
 1. In an empty terminal, `roslaunch godel_calibration_config blending_calibration.launch`.
 2. When the previous node has come up, you're ready to begin. In a new terminal, `rosservice call /calibration_service`. The robot should automatically move through the poses you defined and take images at each.
-3. When the routine is finished, the new joint values will be written to `<path>/godel/godel_calibration_config/yaml/godel_mutable_joint_states.yamlnew`.  
+3. When the routine is finished, the new joint values will be written to `<path>/godel/godel_calibration_config/yaml/godel_mutable_joint_states.yamlnew`.
+4. These new values can be copied into the end effector description in the `godel_robot_config/urdf` directory.
 
 ## Operation ##
+1. Bring up the appropriate robot launch file. For example, given an ABB IRB2400: `roslaunch godel_surface_detection irb2400_blending.launch sim_robot:=false sim_sensor:=false robot_ip:=<ip>`. Replacing the `<ip>` with the appropriate value.
+
+2. Bring up the camera: `roslaunch godel_surface_detection sia20d_sensor_setup.launch`.
+
+3. If the simple menu is not active, you can add it through a menu at the top of the interface: `Panels -> Add New Panel -> godel_simple_gui -> Blending Panel`.
+
+4. The rest should follow from the menus.
 
 ## Best Practices ##
