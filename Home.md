@@ -102,10 +102,23 @@ And in a seperate terminal:
 
 Now `rosrun caljob_creator caljob_creator_node`. This should bring up a camera feed. With the **window selected**, press `<space` to capture a joint state and `q` to quit and save.
 
-Now place your calibration target in the workcell and and jog the robot until it can see the entire target. Now move the robot so that it views the target from a new angle. Try to get at least 12 images at different angles and with the target in different parts of the image (e.g. center vs. in a corner). When you're done, press `q` and note the presence of `caljob.yaml` file in your working directory.
+1. First place your calibration target in the workcell and and jog the robot until it can see the entire target. 
 
+2. Now move the robot so that it views the target from a new angle. Press space to record a joint position.
 
+3. Try to get at least 12 images at different angles and with the target in different parts of the image (e.g. center vs. in a corner). 
 
+4. When you're done, press `q` and note the presence of `caljob.yaml` file in your working directory.
+
+5. Now navigate to the `godel/godel_calibration_configuration/yaml/` directory. Copy the caljob file into this directory and rename it to something meaningful.
+
+6. Navigate back to the `godel/godel_calibration_configuration/launch/` directory. Open the `blending_calibration.launch` file and change the value corresponding to the `cal_job_file` key inside the rosparam list to the name of your file.
+
+Now we're ready to actually run the calibration. Keep both the camera node and the `<robot_name>_calib_moveit_planning_execution.launch` node going.
+
+1. In an empty terminal, `roslaunch godel_calibration_config blending_calibration.launch`.
+2. When the previous node has come up, you're ready to begin. In a new terminal, `rosservice call /calibration_service`. The robot should automatically move through the poses you defined and take images at each.
+3. When the routine is finished, the new joint values will be written to `<path>/godel/godel_calibration_config/yaml/godel_mutable_joint_states.yamlnew`.  
 
 ## Operation ##
 
