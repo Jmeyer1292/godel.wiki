@@ -88,6 +88,7 @@ Download the extrinsic calibration library and the caljob creator. Print out the
 
 ```
 git clone https://github.com/ros-industrial/industrial_calibration.git
+git clone https://github.com/Jmeyer1292/caljob_creator
 ```
 
 ## Operation ##
