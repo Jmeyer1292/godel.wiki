@@ -88,9 +88,24 @@ Download the extrinsic calibration library and the caljob creator. Print out the
 
 ```
 git clone https://github.com/ros-industrial/industrial_calibration.git
-cd industrial_calibration
 git clone https://github.com/Jmeyer1292/caljob_creator
 ```
+
+Build your workspace.
+
+Now lets bring up an interface to the robot and the camera:
+```
+roslaunch <robotname>_calib_moveit_planning_execution.launch sim:=false robot_ip:=<ip>
+```
+And in a seperate terminal:
+`roslaunch godel_surface_detection sia20d_sensor_setup.launch `
+
+Now `rosrun caljob_creator caljob_creator_node`. This should bring up a camera feed. With the **window selected**, press `<space` to capture a joint state and `q` to quit and save.
+
+Now place your calibration target in the workcell and and jog the robot until it can see the entire target. Now move the robot so that it views the target from a new angle. Try to get at least 12 images at different angles and with the target in different parts of the image (e.g. center vs. in a corner). When you're done, press `q` and note the presence of `caljob.yaml` file in your working directory.
+
+
+
 
 ## Operation ##
 
