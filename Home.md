@@ -84,7 +84,7 @@ git checkout july_demo_gui
 For the Kinect2, follow the guide that comes as part of the driver: https://github.com/code-iai/iai_kinect2/tree/master/kinect2_calibration. You will need to print a physical target to look at.
 
 ### Extrinsic Calibration of Camera to Robot ###
-Download the extrinsic calibration library and the caljob creator. Print out the visual target from **here TODO**: Please ensure that the spacing and diameter of the circles is maintained. Circles should be 25mm and spacing between centroids should be 35mm.
+Download the extrinsic calibration library and the caljob creator. Print out the visual target from `godel_calibration_config/images`: Please ensure that the spacing and diameter of the circles is maintained. Circles should be 25mm and spacing between centroids should be 35mm.
 
 ```
 git clone https://github.com/ros-industrial/industrial_calibration.git
