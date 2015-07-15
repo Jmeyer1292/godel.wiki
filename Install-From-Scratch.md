@@ -55,3 +55,5 @@ git remote add jmeyer https://github.com/Jmeyer1292/abb.git
 git fetch jmeyer
 git checkout abb_irb2600
 ```
+
+10. Kinect2: Follow instructions at https://github.com/OpenKinect/libfreenect2.git
