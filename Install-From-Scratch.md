@@ -43,17 +43,7 @@ git clone https://github.com/ros-industrial-consortium/godel_openvoronoi.git
 9. ROS-I repos:
    ```
 git clone https://github.com/ros-industrial/industrial_core.git
-git clone https://github.com/ros-industrial/abb.git
-
-cd industrial_core
-git remote add jmeyer https://github.com/Jmeyer1292/industrial_core.git
-git fetch jmeyer
-git checkout issue_trajectory_tolerance_checks
-
-cd ../abb
-git remote add jmeyer https://github.com/Jmeyer1292/abb.git
-git fetch jmeyer
-git checkout abb_irb2600
+git clone https://github.com/ros-industrial/universal_robot.git
 ```
 
 10. Kinect2: Follow instructions at https://github.com/OpenKinect/libfreenect2.git
