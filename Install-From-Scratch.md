@@ -36,14 +36,12 @@ cd ~/ros/godel_ws/src
 git clone https://github.com/ros-industrial-consortium/godel_openvoronoi.git
 ```
 
-7. `sudo apt-get install libcurl4-openssl-dev`
+7. `git clone https://github.com/Jmeyer1292/abb_file_suite.git`
 
-8. `git clone https://github.com/Jmeyer1292/abb_file_suite.git`
-
-9. ROS-I repos:
+8. ROS-I repos:
    ```
 git clone https://github.com/ros-industrial/industrial_core.git
 git clone https://github.com/ros-industrial/universal_robot.git
 ```
 
-10. Kinect2: Follow instructions at https://github.com/OpenKinect/libfreenect2.git
+9. Kinect2: Follow instructions at https://github.com/code-iai/iai_kinect2
