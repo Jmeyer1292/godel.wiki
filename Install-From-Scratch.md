@@ -45,3 +45,10 @@ git clone https://github.com/ros-industrial/universal_robot.git
 ```
 
 9. Kinect2: Follow instructions at https://github.com/code-iai/iai_kinect2
+
+10. Godel itself:
+```
+cd <path>/godel_ws/src
+git clone https://github.com/Jmeyer1292/godel.git
+git checkout ur_additions
+```
